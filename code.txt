@@ -10,3 +10,7 @@ def add(a, b):
 greet("Om")
 result = add(10, 20)
 print(f"Sum is: {result}")
+# Run the functions
+greet("Om")
+result = add(10, 20)
+print(f"Sum is: {result}")
